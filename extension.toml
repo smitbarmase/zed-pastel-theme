@@ -1,0 +1,7 @@
+id = "zed-pastel-theme"
+name = "Pastel"
+version = "0.1.0"
+schema_version = 1
+authors = ["Smit Barmase <heysmitbarmase@gmail.com>"]
+description = "inspired by vitesse theme"
+repository = "https://github.com/smitbarmase/zed-pastel-theme"

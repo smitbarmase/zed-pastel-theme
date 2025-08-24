@@ -1,0 +1,14 @@
+{
+	"name": "zed-pastel-theme",
+	"private": true,
+	"scripts": {
+		"build": "bun src",
+		"watch": "bun --watch src",
+		"prepare": "husky"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.2.19",
+		"husky": "^9.1.7",
+		"typescript": "^5.8.3"
+	}
+}
